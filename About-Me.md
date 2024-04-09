@@ -3,11 +3,11 @@
 **Phone:** 15021849012    **Email**: 11191162@qq.com  
 
 ### Professional Summary
-Accomplished IT professional with over 15 years of comprehensive experience in web solution development for diverse businesses. Proven track record in solution architecture design, end-to-end SDLC management, R&D process standardization, resource allocation, cost control, and vendor management. Expert in Java, Spring Cloud, Kubernetes, Azure, and other cutting-edge technologies, with a keen understanding of Blockchain and AI frameworks.
+Accomplished IT professional with over 15 years of comprehensive experience in web solution development for diverse businesses. Proven track record in solution architecture design, end-to-end SDLC management, R&D process standardization, resource allocation, cost control, and vendor management. Expert in Java, Spring Cloud, Kubernetes, Azure, and other cutting-edge technologies, with a keen understanding of Blockchain and AI frameworks. 
 
 ### Technical Skills
 - **Programming Languages:** Java, C#, Python
-- **Frameworks & Tools:** Spring Cloud,ShardingJDBC, Nacos, Vue, Elasticsearch, Apache Camel, Kubernetes,  Apollo, CAT, xxlJob, Seata, Arthas, Tibco EMS, Prometheus, Grafana, WPF, Electron, Redis, MySQL，Azure, Jira, Confluence
+- **Frameworks & Tools:** Spring Cloud, OPENAPI, ShardingJDBC, Nacos, Vue, Elasticsearch, Apache Camel, Kubernetes,  Apollo, CAT, xxlJob, Seata, Arthas, Tibco EMS, Prometheus, Grafana, WPF, Electron, Redis, MySQL，Azure, Jira, Confluence
 - **DaaS:** Hadoop, StarRocks, Flume, Kattle, Sqoop, Druid, Spark, Flink, Kafka, Presto, Atlas, DataHub, Superset
 - **Blockchain & AI:** Fabric, ChainMaker, BSN, TensorFlow, PyTorch, Deep Java Library, LLM, RAG, Langchain, LlamaIndex, ollama, Spring AI
                      
@@ -16,7 +16,8 @@ Accomplished IT professional with over 15 years of comprehensive experience in w
 **OneConnect Financial Technology Co. Ltd. | Software Architect |April 2018 - Present**
 
 - Lead technical teams in Shanghai and Shenzhen to deliver innovative web solutions for SME financing, supply chain finance, credit services, and government regulation.
-- Designed solution architectures and managed all phases of the SDLC, ensuring high-quality outcomes.
+- Designed solution architectures with Spring Cloud and OPENAPI Design.
+- Managed all phases of the SDLC, ensuring high-quality outcomes.
 - Standardized R&D processes, controlled costs, and managed vendor relationships for optimal efficiency.
 
 
